@@ -1,4 +1,4 @@
-#DATA TYPES IN PYTHON:==
+#Day-02: DATA TYPES IN PYTHON:==
 
 #1.NUMERIC DATE TYPES:==It stores the numerical values
 number=100
