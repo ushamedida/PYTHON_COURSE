@@ -10,7 +10,7 @@ def alphabet_count(str1):
         if ch in "aeiouAEIOU":
             vowels_count+=1
         else:
-            consonents_count+=1
+          consonents_count+=1
     return [vowels_count,consonents_count]
 result=alphabet_count("python program")
 print(result)
